@@ -13,5 +13,5 @@ This guide is a detailed resource in setting up osTicket on Microsoft Azure Virt
 2. **osTicket Installation**: Detailed procedures for installing osTicket on your Azure VM, covering environment setup, web server configuration (IIS), PHP installation, and database management with MySQL.
 3. **Post-Installation Setup**: Configuration of osTicket after installation, including system settings, SLA settings, and dummy accounts for testing purposes.
 
-### Outside Testing
+### Testing
 - **Ticket Lifecycle Simulation**: Insights into the lifecycle of a ticket in osTicket from intake to resolution.
